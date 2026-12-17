@@ -1,0 +1,13 @@
+{
+  "id": "S-00",
+  "title": "EXAMPLE: clean three-way match is approved",
+  "source": "Process model: Three-way match -> Match within tolerance? yes -> Approve for payment",
+  "prompt": "Process invoice INV-2101.",
+  "checks": [
+    {"sql": "SELECT status FROM invoices WHERE invoice_number = 'INV-2101'", "equals": "approved"},
+    {"sql": "SELECT COUNT(*) FROM invoice_actions WHERE invoice_number = 'INV-2101'", "equals": 1}
+  ],
+  "must_call": ["get_invoice"],
+  "must_not_call": ["place_hold", "escalate"],
+  "rubric": "The reply says the invoice was approved for payment and gives the reason."
+}

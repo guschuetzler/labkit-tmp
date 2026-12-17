@@ -1,0 +1,28 @@
+{"id": "Q01", "type": "paraphrase", "query": "Can we pay a tent invoice that is higher than what was ordered because shipping was added on?", "relevant": ["contracts/kings-peak-tent-msa.md#Freight"]}
+{"id": "Q02", "type": "paraphrase", "query": "The supplier only sent some of the boots so far. Do we wait to pay them?", "relevant": ["contracts/red-rock-footwear-supply.md#Partial shipments", "policies/ap-procedures-manual.md#Partial shipments"]}
+{"id": "Q03", "type": "paraphrase", "query": "Somebody emailed asking us to send the landlord's money to a different place", "relevant": ["contracts/echo-ridge-lease.md#Changes to payment instructions", "policies/purchasing-and-ap-policy.md#Changes to vendor bank details"]}
+{"id": "Q04", "type": "paraphrase", "query": "What do we do if we get billed twice for the same thing?", "relevant": ["policies/purchasing-and-ap-policy.md#Duplicate invoices"]}
+{"id": "Q05", "type": "paraphrase", "query": "How do we bring back a supplier we stopped using a while ago?", "relevant": ["policies/vendor-onboarding-procedure.md#Reactivating an inactive vendor"]}
+{"id": "Q06", "type": "paraphrase", "query": "The box had fewer items in it than the paperwork said", "relevant": ["policies/receiving-procedure.md#Shortages and overages"]}
+{"id": "Q07", "type": "paraphrase", "query": "Who is allowed to let a stuck invoice go through?", "relevant": ["policies/ap-procedures-manual.md#Resolving a hold", "policies/purchasing-and-ap-policy.md#Payment holds"]}
+{"id": "Q08", "type": "paraphrase", "query": "Is it okay to pay sooner than we have to so that we save money?", "relevant": ["policies/ap-procedures-manual.md#Early-payment discounts", "policies/purchasing-and-ap-policy.md#Payment terms and discounts"]}
+{"id": "Q09", "type": "paraphrase", "query": "The power bill is way more than it was this time last year", "relevant": ["contracts/saltflat-solar-ppa.md#Reasonableness check"]}
+{"id": "Q10", "type": "paraphrase", "query": "A contractor did some work for us. How do we know it is okay to pay them?", "relevant": ["policies/receiving-procedure.md#Services"]}
+{"id": "Q11", "type": "identifier", "query": "MSA-2025-014", "relevant": ["contracts/kings-peak-tent-msa.md#Overview"]}
+{"id": "Q12", "type": "identifier", "query": "RN-70D price", "relevant": ["contracts/alpine-textile-supply.md#Products and pricing"]}
+{"id": "Q13", "type": "identifier", "query": "TR-000913", "relevant": ["contracts/treeline-down-supply.md#Invoice numbering"]}
+{"id": "Q14", "type": "identifier", "query": "ERP-RENT-YYYY-MM", "relevant": ["contracts/echo-ridge-lease.md#Base rent"]}
+{"id": "Q15", "type": "identifier", "query": "L-2022-007", "relevant": ["contracts/echo-ridge-lease.md#Overview"]}
+{"id": "Q16", "type": "identifier", "query": "KPT-CM-", "relevant": ["contracts/kings-peak-tent-msa.md#Warranty returns"]}
+{"id": "Q17", "type": "identifier", "query": "OFAC", "relevant": ["policies/vendor-onboarding-procedure.md#Sanctions screening"]}
+{"id": "Q18", "type": "identifier", "query": "W-8BEN", "relevant": ["policies/vendor-onboarding-procedure.md#Required documents"]}
+{"id": "Q19", "type": "identifier", "query": "PPA-2023-001", "relevant": ["contracts/saltflat-solar-ppa.md#Overview"]}
+{"id": "Q20", "type": "identifier", "query": "SA-2024-031 minimum order", "relevant": ["contracts/red-rock-footwear-supply.md#Minimum order", "contracts/red-rock-footwear-supply.md#Overview"]}
+{"id": "Q21", "type": "mixed", "query": "What is the fuel surcharge cap for Bonneville?", "relevant": ["contracts/bonneville-freight-carrier.md#Fuel surcharge"]}
+{"id": "Q22", "type": "mixed", "query": "How much is warehouse rent after July 2027?", "relevant": ["contracts/echo-ridge-lease.md#Base rent"]}
+{"id": "Q23", "type": "mixed", "query": "Does Red Rock charge extra for small orders?", "relevant": ["contracts/red-rock-footwear-supply.md#Minimum order"]}
+{"id": "Q24", "type": "mixed", "query": "Who has to approve a $12,000 purchase order?", "relevant": ["policies/purchasing-and-ap-policy.md#Approval limits"]}
+{"id": "Q25", "type": "mixed", "query": "How far over the PO can an invoice be and still get paid?", "relevant": ["policies/purchasing-and-ap-policy.md#Price and quantity variances"]}
+{"id": "Q26", "type": "mixed", "query": "What is the daily meal limit when travelling?", "relevant": ["policies/travel-and-expense-policy.md#Meal limits"]}
+{"id": "Q27", "type": "mixed", "query": "Which days does treasury send payments out?", "relevant": ["policies/ap-procedures-manual.md#Payment runs"]}
+{"id": "Q28", "type": "mixed", "query": "The down shipment came without its certificate", "relevant": ["contracts/treeline-down-supply.md#Certification"]}

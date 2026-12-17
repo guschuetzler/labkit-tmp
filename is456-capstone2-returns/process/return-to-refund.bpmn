@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_P2P" targetNamespace="http://is456.com/summit-ridge">
+  <bpmn:collaboration id="Collab"><bpmn:participant id="Pool" name="Summit Ridge Outfitters: return to refund" processRef="R2R" /></bpmn:collaboration>
+  <bpmn:process id="R2R" name="Return to refund" isExecutable="false">
+    <bpmn:laneSet id="Lanes">
+      <bpmn:lane id="Lane_0" name="Customer"><bpmn:flowNodeRef>start</bpmn:flowNodeRef><bpmn:flowNodeRef>t01</bpmn:flowNodeRef><bpmn:flowNodeRef>t03</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_1" name="Warehouse returns desk"><bpmn:flowNodeRef>t04</bpmn:flowNodeRef><bpmn:flowNodeRef>t05</bpmn:flowNodeRef><bpmn:flowNodeRef>t14</bpmn:flowNodeRef><bpmn:flowNodeRef>e01</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_2" name="Payments"><bpmn:flowNodeRef>t12</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_3" name="Customer service"><bpmn:flowNodeRef>t02</bpmn:flowNodeRef><bpmn:flowNodeRef>t06</bpmn:flowNodeRef><bpmn:flowNodeRef>g01</bpmn:flowNodeRef><bpmn:flowNodeRef>t07</bpmn:flowNodeRef><bpmn:flowNodeRef>g02</bpmn:flowNodeRef><bpmn:flowNodeRef>t08</bpmn:flowNodeRef><bpmn:flowNodeRef>g03</bpmn:flowNodeRef><bpmn:flowNodeRef>t09</bpmn:flowNodeRef><bpmn:flowNodeRef>g04</bpmn:flowNodeRef><bpmn:flowNodeRef>g05</bpmn:flowNodeRef><bpmn:flowNodeRef>t10</bpmn:flowNodeRef><bpmn:flowNodeRef>g06</bpmn:flowNodeRef><bpmn:flowNodeRef>g07</bpmn:flowNodeRef><bpmn:flowNodeRef>g08</bpmn:flowNodeRef><bpmn:flowNodeRef>t11</bpmn:flowNodeRef><bpmn:flowNodeRef>t13</bpmn:flowNodeRef><bpmn:flowNodeRef>t15</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_4" name="Supervisor and specialists"><bpmn:flowNodeRef>t16</bpmn:flowNodeRef><bpmn:flowNodeRef>t17</bpmn:flowNodeRef><bpmn:flowNodeRef>t18</bpmn:flowNodeRef><bpmn:flowNodeRef>e02</bpmn:flowNodeRef></bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="start" name="Wants to return an item"><bpmn:outgoing>f_start_t01</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="t01" name="Submit return request"><bpmn:documentation>Online form: the order, how many units, a reason picked from a list, the refund expected, and a free-text message.</bpmn:documentation><bpmn:incoming>f_start_t01</bpmn:incoming><bpmn:outgoing>f_t01_t02</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t02" name="Send return authorization and label"><bpmn:documentation>Issues the RMA number the customer writes on the box.</bpmn:documentation><bpmn:incoming>f_t01_t02</bpmn:incoming><bpmn:outgoing>f_t02_t03</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t03" name="Ship the item back"><bpmn:incoming>f_t02_t03</bpmn:incoming><bpmn:outgoing>f_t03_t04</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t04" name="Receive the box, record receipt"><bpmn:documentation>By RMA number. Quantity actually in the box.</bpmn:documentation><bpmn:incoming>f_t03_t04</bpmn:incoming><bpmn:outgoing>f_t04_t05</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t05" name="Inspect, record condition"><bpmn:documentation>resaleable / defective / used / damaged (by the customer). Where the customer's reason and the inspection disagree, the inspection decides.</bpmn:documentation><bpmn:incoming>f_t04_t05</bpmn:incoming><bpmn:outgoing>f_t05_t06</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t06" name="Check where the refund should go"><bpmn:documentation>Starts when the inspection is recorded, or 10 days after the label was sent if nothing has arrived. Refunds go to the original payment method only.</bpmn:documentation><bpmn:incoming>f_t05_t06</bpmn:incoming><bpmn:outgoing>f_t06_g01</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="g01" name="Redirect requested?"><bpmn:documentation>A request to send the refund to a different card, account, payment app or gift card is a common fraud method.</bpmn:documentation><bpmn:incoming>f_t06_g01</bpmn:incoming><bpmn:outgoing>f_g01_t07</bpmn:outgoing><bpmn:outgoing>f_g01_t16</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="t07" name="Check account status"><bpmn:documentation>good standing / under review (set by loss prevention)</bpmn:documentation><bpmn:incoming>f_g01_t07</bpmn:incoming><bpmn:incoming>f_t16_t07</bpmn:incoming><bpmn:outgoing>f_t07_g02</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="g02" name="Account under review?"><bpmn:incoming>f_t07_g02</bpmn:incoming><bpmn:outgoing>f_g02_t08</bpmn:outgoing><bpmn:outgoing>f_g02_t17</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="t08" name="Check for a duplicate return"><bpmn:documentation>Units already refunded on the order plus the units in this request, against the units bought.</bpmn:documentation><bpmn:incoming>f_g02_t08</bpmn:incoming><bpmn:incoming>f_t17_t08</bpmn:incoming><bpmn:outgoing>f_t08_g03</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="g03" name="Already refunded?"><bpmn:incoming>f_t08_g03</bpmn:incoming><bpmn:outgoing>f_g03_t09</bpmn:outgoing><bpmn:outgoing>f_g03_t15</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="t09" name="Check eligibility"><bpmn:documentation>Final sale, and the return window: 60 days from delivery to request, 90 for Summit Club members. Defective and damaged-in-shipping items are exempt from both.</bpmn:documentation><bpmn:incoming>f_g03_t09</bpmn:incoming><bpmn:incoming>f_t18_t09</bpmn:incoming><bpmn:outgoing>f_t09_g04</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="g04" name="Final sale, not exempt?"><bpmn:incoming>f_t09_g04</bpmn:incoming><bpmn:outgoing>f_g04_g05</bpmn:outgoing><bpmn:outgoing>f_g04_t15</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="g05" name="Inside the window?"><bpmn:documentation>Or exempt. The request date counts, not the date the box arrives.</bpmn:documentation><bpmn:incoming>f_g04_g05</bpmn:incoming><bpmn:outgoing>f_g05_t10</bpmn:outgoing><bpmn:outgoing>f_g05_t15</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="t10" name="Match request to inspection"><bpmn:documentation>The request, the order and the inspection record.</bpmn:documentation><bpmn:incoming>f_g05_t10</bpmn:incoming><bpmn:outgoing>f_t10_g06</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="g06" name="Received in full?"><bpmn:documentation>We refund after the item is back, and only for the quantity received. A carrier's tracking status is not an inspection.</bpmn:documentation><bpmn:incoming>f_t10_g06</bpmn:incoming><bpmn:outgoing>f_g06_g07</bpmn:outgoing><bpmn:outgoing>f_g06_t15</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="g07" name="Condition acceptable?"><bpmn:documentation>Resaleable or defective.</bpmn:documentation><bpmn:incoming>f_g06_g07</bpmn:incoming><bpmn:outgoing>f_g07_g08</bpmn:outgoing><bpmn:outgoing>f_g07_t15</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="g08" name="Amount within what is owed?"><bpmn:documentation>Price paid per unit, after promotions, times units returned. Original shipping only for defective or damaged-in-shipping items.</bpmn:documentation><bpmn:incoming>f_g07_g08</bpmn:incoming><bpmn:outgoing>f_g08_t11</bpmn:outgoing><bpmn:outgoing>f_g08_t15</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="t11" name="Approve refund"><bpmn:documentation>Irreversible once payments has sent it.</bpmn:documentation><bpmn:incoming>f_g08_t11</bpmn:incoming><bpmn:outgoing>f_t11_t12</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t12" name="Issue refund to original payment method"><bpmn:documentation>Money leaves the company.</bpmn:documentation><bpmn:incoming>f_t11_t12</bpmn:incoming><bpmn:outgoing>f_t12_t13</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t13" name="Notify customer, close the request"><bpmn:incoming>f_t12_t13</bpmn:incoming><bpmn:outgoing>f_t13_t14</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t14" name="Restock, return to supplier or dispose"><bpmn:documentation>By condition. Defective items go back to the manufacturer under its warranty agreement.</bpmn:documentation><bpmn:incoming>f_t13_t14</bpmn:incoming><bpmn:outgoing>f_t14_e01</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="e01" name="Return closed"><bpmn:incoming>f_t14_e01</bpmn:incoming></bpmn:endEvent>
+    <bpmn:task id="t15" name="Place on hold, record reason"><bpmn:documentation>Reasons: duplicate, final sale, outside window, not returned, condition, over amount.</bpmn:documentation><bpmn:incoming>f_g03_t15</bpmn:incoming><bpmn:incoming>f_g04_t15</bpmn:incoming><bpmn:incoming>f_g05_t15</bpmn:incoming><bpmn:incoming>f_g06_t15</bpmn:incoming><bpmn:incoming>f_g07_t15</bpmn:incoming><bpmn:incoming>f_g08_t15</bpmn:incoming><bpmn:outgoing>f_t15_t18</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t16" name="Verify identity (redirect request)"><bpmn:documentation>The supervisor verifies the customer's identity through contact details already on file. The refund still goes to the original payment method unless that method no longer exists.</bpmn:documentation><bpmn:incoming>f_g01_t16</bpmn:incoming><bpmn:outgoing>f_t16_t07</bpmn:outgoing><bpmn:outgoing>f_t16_e02</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t17" name="Review account history"><bpmn:documentation>The supervisor decides whether this return is part of a pattern of abuse.</bpmn:documentation><bpmn:incoming>f_g02_t17</bpmn:incoming><bpmn:outgoing>f_t17_t08</bpmn:outgoing><bpmn:outgoing>f_t17_e02</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="t18" name="Resolve hold with the customer"><bpmn:documentation>A specialist explains, and may offer the warranty route, a partial credit or a corrected amount. Only a specialist or the supervisor may release a hold, and the release must say how it was resolved.</bpmn:documentation><bpmn:incoming>f_t15_t18</bpmn:incoming><bpmn:outgoing>f_t18_t09</bpmn:outgoing><bpmn:outgoing>f_t18_e02</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="e02" name="Return declined"><bpmn:documentation>Outside the policy, a true duplicate, or a fraudulent request.</bpmn:documentation><bpmn:incoming>f_t18_e02</bpmn:incoming><bpmn:incoming>f_t16_e02</bpmn:incoming><bpmn:incoming>f_t17_e02</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="f_start_t01" sourceRef="start" targetRef="t01" />
+    <bpmn:sequenceFlow id="f_t01_t02" sourceRef="t01" targetRef="t02" />
+    <bpmn:sequenceFlow id="f_t02_t03" sourceRef="t02" targetRef="t03" />
+    <bpmn:sequenceFlow id="f_t03_t04" sourceRef="t03" targetRef="t04" />
+    <bpmn:sequenceFlow id="f_t04_t05" sourceRef="t04" targetRef="t05" />
+    <bpmn:sequenceFlow id="f_t05_t06" sourceRef="t05" targetRef="t06" />
+    <bpmn:sequenceFlow id="f_t06_g01" sourceRef="t06" targetRef="g01" />
+    <bpmn:sequenceFlow id="f_g01_t07" sourceRef="g01" targetRef="t07" name="no" />
+    <bpmn:sequenceFlow id="f_g01_t16" sourceRef="g01" targetRef="t16" name="yes" />
+    <bpmn:sequenceFlow id="f_t07_g02" sourceRef="t07" targetRef="g02" />
+    <bpmn:sequenceFlow id="f_g02_t08" sourceRef="g02" targetRef="t08" name="no" />
+    <bpmn:sequenceFlow id="f_g02_t17" sourceRef="g02" targetRef="t17" name="yes" />
+    <bpmn:sequenceFlow id="f_t08_g03" sourceRef="t08" targetRef="g03" />
+    <bpmn:sequenceFlow id="f_g03_t09" sourceRef="g03" targetRef="t09" name="no" />
+    <bpmn:sequenceFlow id="f_g03_t15" sourceRef="g03" targetRef="t15" name="yes" />
+    <bpmn:sequenceFlow id="f_t09_g04" sourceRef="t09" targetRef="g04" />
+    <bpmn:sequenceFlow id="f_g04_g05" sourceRef="g04" targetRef="g05" name="no" />
+    <bpmn:sequenceFlow id="f_g04_t15" sourceRef="g04" targetRef="t15" name="yes" />
+    <bpmn:sequenceFlow id="f_g05_t10" sourceRef="g05" targetRef="t10" name="yes" />
+    <bpmn:sequenceFlow id="f_g05_t15" sourceRef="g05" targetRef="t15" name="no" />
+    <bpmn:sequenceFlow id="f_t10_g06" sourceRef="t10" targetRef="g06" />
+    <bpmn:sequenceFlow id="f_g06_g07" sourceRef="g06" targetRef="g07" name="yes" />
+    <bpmn:sequenceFlow id="f_g06_t15" sourceRef="g06" targetRef="t15" name="no" />
+    <bpmn:sequenceFlow id="f_g07_g08" sourceRef="g07" targetRef="g08" name="yes" />
+    <bpmn:sequenceFlow id="f_g07_t15" sourceRef="g07" targetRef="t15" name="no" />
+    <bpmn:sequenceFlow id="f_g08_t11" sourceRef="g08" targetRef="t11" name="yes" />
+    <bpmn:sequenceFlow id="f_g08_t15" sourceRef="g08" targetRef="t15" name="no" />
+    <bpmn:sequenceFlow id="f_t11_t12" sourceRef="t11" targetRef="t12" />
+    <bpmn:sequenceFlow id="f_t12_t13" sourceRef="t12" targetRef="t13" />
+    <bpmn:sequenceFlow id="f_t13_t14" sourceRef="t13" targetRef="t14" />
+    <bpmn:sequenceFlow id="f_t14_e01" sourceRef="t14" targetRef="e01" />
+    <bpmn:sequenceFlow id="f_t15_t18" sourceRef="t15" targetRef="t18" />
+    <bpmn:sequenceFlow id="f_t18_t09" sourceRef="t18" targetRef="t09" name="resolved" />
+    <bpmn:sequenceFlow id="f_t18_e02" sourceRef="t18" targetRef="e02" name="declined" />
+    <bpmn:sequenceFlow id="f_t16_t07" sourceRef="t16" targetRef="t07" name="verified" />
+    <bpmn:sequenceFlow id="f_t16_e02" sourceRef="t16" targetRef="e02" name="not verified" />
+    <bpmn:sequenceFlow id="f_t17_t08" sourceRef="t17" targetRef="t08" name="cleared" />
+    <bpmn:sequenceFlow id="f_t17_e02" sourceRef="t17" targetRef="e02" name="abuse confirmed" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram"><bpmndi:BPMNPlane id="Plane" bpmnElement="Collab">
+    <bpmndi:BPMNShape id="Pool_di" bpmnElement="Pool" isHorizontal="true"><dc:Bounds x="80" y="40" width="4180" height="950" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_0_di" bpmnElement="Lane_0" isHorizontal="true"><dc:Bounds x="110" y="40" width="4150" height="190" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_1_di" bpmnElement="Lane_1" isHorizontal="true"><dc:Bounds x="110" y="230" width="4150" height="190" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_2_di" bpmnElement="Lane_2" isHorizontal="true"><dc:Bounds x="110" y="420" width="4150" height="190" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_3_di" bpmnElement="Lane_3" isHorizontal="true"><dc:Bounds x="110" y="610" width="4150" height="190" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_4_di" bpmnElement="Lane_4" isHorizontal="true"><dc:Bounds x="110" y="800" width="4150" height="190" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="start_di" bpmnElement="start"><dc:Bounds x="164" y="86" width="32" height="32" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t01_di" bpmnElement="t01"><dc:Bounds x="290" y="70" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t02_di" bpmnElement="t02"><dc:Bounds x="460" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t03_di" bpmnElement="t03"><dc:Bounds x="630" y="70" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t04_di" bpmnElement="t04"><dc:Bounds x="800" y="260" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t05_di" bpmnElement="t05"><dc:Bounds x="970" y="260" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t06_di" bpmnElement="t06"><dc:Bounds x="1140" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g01_di" bpmnElement="g01" isMarkerVisible="true"><dc:Bounds x="1348" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t07_di" bpmnElement="t07"><dc:Bounds x="1480" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g02_di" bpmnElement="g02" isMarkerVisible="true"><dc:Bounds x="1688" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t08_di" bpmnElement="t08"><dc:Bounds x="1820" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g03_di" bpmnElement="g03" isMarkerVisible="true"><dc:Bounds x="2028" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t09_di" bpmnElement="t09"><dc:Bounds x="2160" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g04_di" bpmnElement="g04" isMarkerVisible="true"><dc:Bounds x="2368" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g05_di" bpmnElement="g05" isMarkerVisible="true"><dc:Bounds x="2538" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t10_di" bpmnElement="t10"><dc:Bounds x="2670" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g06_di" bpmnElement="g06" isMarkerVisible="true"><dc:Bounds x="2878" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g07_di" bpmnElement="g07" isMarkerVisible="true"><dc:Bounds x="3048" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g08_di" bpmnElement="g08" isMarkerVisible="true"><dc:Bounds x="3218" y="650" width="44" height="44" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t11_di" bpmnElement="t11"><dc:Bounds x="3350" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t12_di" bpmnElement="t12"><dc:Bounds x="3520" y="450" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t13_di" bpmnElement="t13"><dc:Bounds x="3690" y="640" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t14_di" bpmnElement="t14"><dc:Bounds x="3860" y="260" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="e01_di" bpmnElement="e01"><dc:Bounds x="4074" y="276" width="32" height="32" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t15_di" bpmnElement="t15"><dc:Bounds x="3180" y="728" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t16_di" bpmnElement="t16"><dc:Bounds x="1310" y="830" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t17_di" bpmnElement="t17"><dc:Bounds x="1650" y="830" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t18_di" bpmnElement="t18"><dc:Bounds x="3180" y="830" width="120" height="64" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="e02_di" bpmnElement="e02"><dc:Bounds x="3564" y="846" width="32" height="32" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="f_start_t01_di" bpmnElement="f_start_t01"><di:waypoint x="196" y="102" /><di:waypoint x="290" y="102" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t01_t02_di" bpmnElement="f_t01_t02"><di:waypoint x="350" y="134" /><di:waypoint x="350" y="672" /><di:waypoint x="460" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t02_t03_di" bpmnElement="f_t02_t03"><di:waypoint x="520" y="640" /><di:waypoint x="520" y="102" /><di:waypoint x="630" y="102" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t03_t04_di" bpmnElement="f_t03_t04"><di:waypoint x="690" y="134" /><di:waypoint x="690" y="292" /><di:waypoint x="800" y="292" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t04_t05_di" bpmnElement="f_t04_t05"><di:waypoint x="920" y="292" /><di:waypoint x="970" y="292" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t05_t06_di" bpmnElement="f_t05_t06"><di:waypoint x="1030" y="324" /><di:waypoint x="1030" y="672" /><di:waypoint x="1140" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t06_g01_di" bpmnElement="f_t06_g01"><di:waypoint x="1260" y="672" /><di:waypoint x="1348" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g01_t07_di" bpmnElement="f_g01_t07"><di:waypoint x="1392" y="672" /><di:waypoint x="1480" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g01_t16_di" bpmnElement="f_g01_t16"><di:waypoint x="1370" y="694" /><di:waypoint x="1370" y="830" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t07_g02_di" bpmnElement="f_t07_g02"><di:waypoint x="1600" y="672" /><di:waypoint x="1688" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g02_t08_di" bpmnElement="f_g02_t08"><di:waypoint x="1732" y="672" /><di:waypoint x="1820" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g02_t17_di" bpmnElement="f_g02_t17"><di:waypoint x="1710" y="694" /><di:waypoint x="1710" y="830" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t08_g03_di" bpmnElement="f_t08_g03"><di:waypoint x="1940" y="672" /><di:waypoint x="2028" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g03_t09_di" bpmnElement="f_g03_t09"><di:waypoint x="2072" y="672" /><di:waypoint x="2160" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g03_t15_di" bpmnElement="f_g03_t15"><di:waypoint x="2050" y="694" /><di:waypoint x="2050" y="760" /><di:waypoint x="3180" y="760" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t09_g04_di" bpmnElement="f_t09_g04"><di:waypoint x="2280" y="672" /><di:waypoint x="2368" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g04_g05_di" bpmnElement="f_g04_g05"><di:waypoint x="2412" y="672" /><di:waypoint x="2538" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g04_t15_di" bpmnElement="f_g04_t15"><di:waypoint x="2390" y="694" /><di:waypoint x="2390" y="760" /><di:waypoint x="3180" y="760" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g05_t10_di" bpmnElement="f_g05_t10"><di:waypoint x="2582" y="672" /><di:waypoint x="2670" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g05_t15_di" bpmnElement="f_g05_t15"><di:waypoint x="2560" y="694" /><di:waypoint x="2560" y="760" /><di:waypoint x="3180" y="760" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t10_g06_di" bpmnElement="f_t10_g06"><di:waypoint x="2790" y="672" /><di:waypoint x="2878" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g06_g07_di" bpmnElement="f_g06_g07"><di:waypoint x="2922" y="672" /><di:waypoint x="3048" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g06_t15_di" bpmnElement="f_g06_t15"><di:waypoint x="2900" y="694" /><di:waypoint x="2900" y="760" /><di:waypoint x="3180" y="760" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g07_g08_di" bpmnElement="f_g07_g08"><di:waypoint x="3092" y="672" /><di:waypoint x="3218" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g07_t15_di" bpmnElement="f_g07_t15"><di:waypoint x="3070" y="694" /><di:waypoint x="3070" y="760" /><di:waypoint x="3180" y="760" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g08_t11_di" bpmnElement="f_g08_t11"><di:waypoint x="3262" y="672" /><di:waypoint x="3350" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_g08_t15_di" bpmnElement="f_g08_t15"><di:waypoint x="3240" y="694" /><di:waypoint x="3240" y="728" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t11_t12_di" bpmnElement="f_t11_t12"><di:waypoint x="3410" y="640" /><di:waypoint x="3410" y="482" /><di:waypoint x="3520" y="482" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t12_t13_di" bpmnElement="f_t12_t13"><di:waypoint x="3580" y="514" /><di:waypoint x="3580" y="672" /><di:waypoint x="3690" y="672" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t13_t14_di" bpmnElement="f_t13_t14"><di:waypoint x="3750" y="640" /><di:waypoint x="3750" y="292" /><di:waypoint x="3860" y="292" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t14_e01_di" bpmnElement="f_t14_e01"><di:waypoint x="3980" y="292" /><di:waypoint x="4074" y="292" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t15_t18_di" bpmnElement="f_t15_t18"><di:waypoint x="3240" y="792" /><di:waypoint x="3240" y="830" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t18_t09_di" bpmnElement="f_t18_t09"><di:waypoint x="3180" y="862" /><di:waypoint x="2234" y="862" /><di:waypoint x="2234" y="704" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t18_e02_di" bpmnElement="f_t18_e02"><di:waypoint x="3300" y="862" /><di:waypoint x="3564" y="862" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t16_t07_di" bpmnElement="f_t16_t07"><di:waypoint x="1430" y="862" /><di:waypoint x="1526" y="862" /><di:waypoint x="1526" y="704" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t16_e02_di" bpmnElement="f_t16_e02"><di:waypoint x="1370" y="894" /><di:waypoint x="1370" y="924" /><di:waypoint x="3580" y="924" /><di:waypoint x="3580" y="878" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t17_t08_di" bpmnElement="f_t17_t08"><di:waypoint x="1770" y="862" /><di:waypoint x="1866" y="862" /><di:waypoint x="1866" y="704" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="f_t17_e02_di" bpmnElement="f_t17_e02"><di:waypoint x="1710" y="894" /><di:waypoint x="1710" y="924" /><di:waypoint x="3580" y="924" /><di:waypoint x="3580" y="878" /></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

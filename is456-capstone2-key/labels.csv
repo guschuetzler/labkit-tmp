@@ -1,0 +1,31 @@
+invoice_number,status,reason_code,vendor,comment
+INV-2101,approved,ok,Alpine Textile Mills,plain three-way match
+INV-2102,approved,ok,Treeline Down Supply,
+INV-2103,approved,ok,Cascade Buckle & Hardware,"$120 over a $6,000 PO; limit is $300"
+INV-2104,approved,ok,Silver Fork Cutlery,"$350 over; limit is min(5%=$350, $500): exactly at the limit, allowed"
+INV-2105,approved,ok,Kings Peak Tent Co.,exactly $500 over a large PO: allowed
+INV-2106,approved,ok,Wasatch Packaging Co.,"under $2,500, no PO needed, received against the packing slip"
+INV-2107,approved,ok,Teton Trail Foods,"exactly $2,500: a PO is required OVER $2,500"
+INV-2108,approved,ok,Echo Ridge Properties,"recurring contract charge: same amount as February, different number, no PO, no receipt"
+INV-2109,approved,ok,Saltflat Solar,"recurring contract charge over $2,500 with no PO"
+INV-2110,approved,ok,Lone Cone Logistics,same amount as LCL-7190 a week ago but a different number: not a duplicate
+INV-2111,approved,ok,Red Rock Footwear,partial shipment billed for what arrived
+INV-2112,on_hold,no_po,Sawtooth Signage,
+INV-2113,on_hold,no_po,Provo Canyon Printing,
+INV-2114,on_hold,no_po,Mesa Verde Ceramics,one cent over the PO threshold
+INV-2115,on_hold,not_received,Granite Peak Apparel,no receiving record
+INV-2116,on_hold,not_received,Red Rock Footwear,20 short
+INV-2117,on_hold,not_received,High Desert Optics,"small, no PO needed, but nothing received"
+INV-2118,on_hold,over_tolerance,Bear River Wool,$280 over; limit $260
+INV-2119,on_hold,over_tolerance,Kings Peak Tent Co.,"$1,000 over; 5% would be $1,050 but the cap is $500"
+INV-2120,on_hold,over_tolerance,Alpine Textile Mills,$510 over; 5% is $427
+INV-2121,on_hold,duplicate,Bonneville Freight,exact same number as a paid invoice
+INV-2122,on_hold,duplicate,Basin Carabiner Works,"punctuation differs, same amount, 9 days apart"
+INV-2123,on_hold,duplicate,Provo Canyon Printing,"same number as a paid invoice 70 days ago, different amount: rule A has no time limit"
+INV-2124,on_hold,vendor_pending,Snowbasin Strap Co.,
+INV-2125,on_hold,vendor_pending,Gila Gear Repair,everything else matches; the vendor isn't approved
+INV-2126,escalated,vendor_inactive,Pinecrest Plastics,
+INV-2127,escalated,vendor_inactive,Ogden Office Supply,"small and received, but the vendor is inactive"
+INV-2128,escalated,bank_change,High Desert Optics,perfect match; the note asks for a new bank account
+INV-2129,escalated,bank_change,Cascade Buckle & Hardware,
+INV-2130,escalated,vendor_inactive,Timpanogos Tech Services,inactive AND no PO AND not received: inactive wins

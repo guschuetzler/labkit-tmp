@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4810 1410" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<rect width="4810" height="1410" fill="#ffffff"/>
+<rect x="80" y="40" width="4690" height="190" fill="#ffffff" stroke="#555"/>
+<text transform="translate(100,135.0) rotate(-90)" text-anchor="middle" font-weight="bold">Requesting department</text>
+<rect x="80" y="230" width="4690" height="190" fill="#f6f7fb" stroke="#555"/>
+<text transform="translate(100,325.0) rotate(-90)" text-anchor="middle" font-weight="bold">Management</text>
+<rect x="80" y="420" width="4690" height="190" fill="#ffffff" stroke="#555"/>
+<text transform="translate(100,515.0) rotate(-90)" text-anchor="middle" font-weight="bold">Purchasing</text>
+<rect x="80" y="610" width="4690" height="190" fill="#f6f7fb" stroke="#555"/>
+<text transform="translate(100,705.0) rotate(-90)" text-anchor="middle" font-weight="bold">Receiving</text>
+<rect x="80" y="800" width="4690" height="190" fill="#ffffff" stroke="#555"/>
+<text transform="translate(100,895.0) rotate(-90)" text-anchor="middle" font-weight="bold">Accounts payable</text>
+<rect x="80" y="990" width="4690" height="190" fill="#f6f7fb" stroke="#555"/>
+<text transform="translate(100,1085.0) rotate(-90)" text-anchor="middle" font-weight="bold">AP manager</text>
+<rect x="80" y="1180" width="4690" height="190" fill="#ffffff" stroke="#555"/>
+<text transform="translate(100,1275.0) rotate(-90)" text-anchor="middle" font-weight="bold">Treasury</text>
+<polyline points="196,102 290,102" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="410,102 498,102" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="542,102 630,102" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="550" y="97" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="520,124 520,482 630,482" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="525" y="140" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="750,102 1880,102 1880,640" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="750,482 838,482" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="882,482 970,482" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="890" y="477" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="860,504 860,534 1200,534 1200,514" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="865" y="520" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="1090,482 1140,482" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="1200,450 1200,292 1310,292" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="1430,292 1518,292" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="1562,292 1694,292" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="1570" y="287" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="1540,314 1540,482 1650,482" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="1545" y="330" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="1710,514 1710,672 1820,672" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="1880,704 1880,862 1990,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="2110,862 2160,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="2280,862 2368,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="2412,862 2500,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="2420" y="857" font-size="11" fill="#1a3e8c" font-style="italic">active</text>
+<polyline points="2390,884 2390,1020" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="2395" y="900" font-size="11" fill="#1a3e8c" font-style="italic">inactive</text>
+<polyline points="2390,840 2390,514" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="2395" y="818" font-size="11" fill="#1a3e8c" font-style="italic">pending approval</text>
+<polyline points="2450,482 3856,482 3856,950 3810,950" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="2620,862 2708,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="2752,862 2840,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="2760" y="857" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="2730,884 2730,950 3690,950" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="2735" y="900" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="2960,862 3048,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="3092,862 3180,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3100" y="857" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="3070,884 3070,1020" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3075" y="900" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="3300,862 3388,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="3432,862 3558,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3440" y="857" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="3410,884 3410,950 3690,950" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3415" y="900" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="3602,862 3728,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3610" y="857" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="3580,884 3580,950 3690,950" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3585" y="900" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="3772,862 3860,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3780" y="857" font-size="11" fill="#1a3e8c" font-style="italic">yes</text>
+<polyline points="3750,884 3750,918" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3755" y="900" font-size="11" fill="#1a3e8c" font-style="italic">no</text>
+<polyline points="3920,894 3920,1242 4030,1242" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="4150,1242 4200,1242" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="4260,1210 4260,862 4370,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="4490,862 4584,862" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="3750,982 3750,1020" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="3690,1052 3254,1052 3254,894" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3634" y="1047" font-size="11" fill="#1a3e8c" font-style="italic">resolved</text>
+<polyline points="3810,1052 4074,1052" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3818" y="1047" font-size="11" fill="#1a3e8c" font-style="italic">not valid</text>
+<polyline points="2450,1052 2546,1052 2546,894" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="2458" y="1047" font-size="11" fill="#1a3e8c" font-style="italic">confirmed</text>
+<polyline points="2390,1084 2390,1114 4090,1114 4090,1068" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="2395" y="1100" font-size="11" fill="#1a3e8c" font-style="italic">not ordered</text>
+<polyline points="3130,1052 3226,1052 3226,894" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3138" y="1047" font-size="11" fill="#1a3e8c" font-style="italic">confirmed</text>
+<polyline points="3070,1084 3070,1114 4090,1114 4090,1068" fill="none" stroke="#444" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="3075" y="1100" font-size="11" fill="#1a3e8c" font-style="italic">not confirmed</text>
+<circle cx="180" cy="102" r="16" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="180" y="132" text-anchor="middle" font-size="11">Need identified</text>
+<rect x="290" y="70" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="350" y="99" text-anchor="middle">Submit purchase</text>
+<text x="350" y="113" text-anchor="middle">request</text>
+<text x="295" y="81" font-size="9" fill="#777">T01</text>
+<polygon points="520,80 542,102 520,124 498,102" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="520" y="106" text-anchor="middle" font-weight="bold">×</text>
+<text x="520" y="60" text-anchor="middle" font-size="11">Over $2,500?</text>
+<text x="496" y="133" font-size="9" fill="#777">G01</text>
+<rect x="630" y="70" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="690" y="99" text-anchor="middle">Order directly, no</text>
+<text x="690" y="113" text-anchor="middle">PO</text>
+<text x="635" y="81" font-size="9" fill="#777">T02</text>
+<rect x="630" y="450" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="690" y="479" text-anchor="middle">Check vendor is</text>
+<text x="690" y="493" text-anchor="middle">approved</text>
+<text x="635" y="461" font-size="9" fill="#777">T03</text>
+<polygon points="860,460 882,482 860,504 838,482" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="860" y="486" text-anchor="middle" font-weight="bold">×</text>
+<text x="860" y="440" text-anchor="middle" font-size="11">Vendor approved?</text>
+<text x="836" y="513" font-size="9" fill="#777">G02</text>
+<rect x="970" y="450" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1030" y="486" text-anchor="middle">Onboard vendor</text>
+<text x="975" y="461" font-size="9" fill="#777">T04</text>
+<rect x="1140" y="450" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1200" y="479" text-anchor="middle">Create purchase</text>
+<text x="1200" y="493" text-anchor="middle">order</text>
+<text x="1145" y="461" font-size="9" fill="#777">T05</text>
+<rect x="1310" y="260" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1370" y="289" text-anchor="middle">Approve purchase</text>
+<text x="1370" y="303" text-anchor="middle">order</text>
+<text x="1315" y="271" font-size="9" fill="#777">T06</text>
+<polygon points="1540,270 1562,292 1540,314 1518,292" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="1540" y="296" text-anchor="middle" font-weight="bold">×</text>
+<text x="1540" y="250" text-anchor="middle" font-size="11">Approved?</text>
+<text x="1516" y="323" font-size="9" fill="#777">G03</text>
+<circle cx="1710" cy="292" r="16" fill="#fff" stroke="#222" stroke-width="3.5"/>
+<text x="1710" y="322" text-anchor="middle" font-size="11">Request declined</text>
+<rect x="1650" y="450" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1710" y="486" text-anchor="middle">Send PO to vendor</text>
+<text x="1655" y="461" font-size="9" fill="#777">T07</text>
+<rect x="1820" y="640" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1880" y="669" text-anchor="middle">Receive goods,</text>
+<text x="1880" y="683" text-anchor="middle">record receipt</text>
+<text x="1825" y="651" font-size="9" fill="#777">T08</text>
+<rect x="1990" y="830" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="2050" y="859" text-anchor="middle">Enter vendor</text>
+<text x="2050" y="873" text-anchor="middle">invoice</text>
+<text x="1995" y="841" font-size="9" fill="#777">T09</text>
+<rect x="2160" y="830" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="2220" y="859" text-anchor="middle">Check vendor</text>
+<text x="2220" y="873" text-anchor="middle">status</text>
+<text x="2165" y="841" font-size="9" fill="#777">T10</text>
+<polygon points="2390,840 2412,862 2390,884 2368,862" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="2390" y="866" text-anchor="middle" font-weight="bold">×</text>
+<text x="2390" y="820" text-anchor="middle" font-size="11">Vendor status?</text>
+<text x="2366" y="893" font-size="9" fill="#777">G04</text>
+<rect x="2500" y="830" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="2560" y="859" text-anchor="middle">Check for</text>
+<text x="2560" y="873" text-anchor="middle">duplicates</text>
+<text x="2505" y="841" font-size="9" fill="#777">T11</text>
+<polygon points="2730,840 2752,862 2730,884 2708,862" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="2730" y="866" text-anchor="middle" font-weight="bold">×</text>
+<text x="2730" y="820" text-anchor="middle" font-size="11">Likely duplicate?</text>
+<text x="2706" y="893" font-size="9" fill="#777">G05</text>
+<rect x="2840" y="830" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="2900" y="859" text-anchor="middle">Check for</text>
+<text x="2900" y="873" text-anchor="middle">bank-detail change</text>
+<text x="2845" y="841" font-size="9" fill="#777">T12</text>
+<polygon points="3070,840 3092,862 3070,884 3048,862" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="3070" y="866" text-anchor="middle" font-weight="bold">×</text>
+<text x="3070" y="820" text-anchor="middle" font-size="11">Change requested?</text>
+<text x="3046" y="893" font-size="9" fill="#777">G06</text>
+<rect x="3180" y="830" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="3240" y="866" text-anchor="middle">Three-way match</text>
+<text x="3185" y="841" font-size="9" fill="#777">T13</text>
+<polygon points="3410,840 3432,862 3410,884 3388,862" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="3410" y="866" text-anchor="middle" font-weight="bold">×</text>
+<text x="3410" y="820" text-anchor="middle" font-size="11">PO present if</text>
+<text x="3410" y="832" text-anchor="middle" font-size="11">required?</text>
+<text x="3386" y="893" font-size="9" fill="#777">G07</text>
+<polygon points="3580,840 3602,862 3580,884 3558,862" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="3580" y="866" text-anchor="middle" font-weight="bold">×</text>
+<text x="3580" y="820" text-anchor="middle" font-size="11">Received in full?</text>
+<text x="3556" y="893" font-size="9" fill="#777">G08</text>
+<polygon points="3750,840 3772,862 3750,884 3728,862" fill="#fff8e1" stroke="#222" stroke-width="1.4"/>
+<text x="3750" y="866" text-anchor="middle" font-weight="bold">×</text>
+<text x="3750" y="820" text-anchor="middle" font-size="11">Within tolerance?</text>
+<text x="3726" y="893" font-size="9" fill="#777">G09</text>
+<rect x="3860" y="830" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="3920" y="859" text-anchor="middle">Approve invoice</text>
+<text x="3920" y="873" text-anchor="middle">for payment</text>
+<text x="3865" y="841" font-size="9" fill="#777">T14</text>
+<rect x="4030" y="1210" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="4090" y="1246" text-anchor="middle">Schedule payment</text>
+<text x="4035" y="1221" font-size="9" fill="#777">T15</text>
+<rect x="4200" y="1210" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="4260" y="1239" text-anchor="middle">Release payment</text>
+<text x="4260" y="1253" text-anchor="middle">run</text>
+<text x="4205" y="1221" font-size="9" fill="#777">T16</text>
+<rect x="4370" y="830" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="4430" y="859" text-anchor="middle">Record payment,</text>
+<text x="4430" y="873" text-anchor="middle">file documents</text>
+<text x="4375" y="841" font-size="9" fill="#777">T17</text>
+<circle cx="4600" cy="862" r="16" fill="#fff" stroke="#222" stroke-width="3.5"/>
+<text x="4600" y="892" text-anchor="middle" font-size="11">Invoice paid</text>
+<rect x="3690" y="918" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="3750" y="947" text-anchor="middle">Place on hold,</text>
+<text x="3750" y="961" text-anchor="middle">record reason</text>
+<text x="3695" y="929" font-size="9" fill="#777">T18</text>
+<rect x="2330" y="1020" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="2390" y="1042" text-anchor="middle">Confirm order was</text>
+<text x="2390" y="1056" text-anchor="middle">real (inactive</text>
+<text x="2390" y="1070" text-anchor="middle">vendor)</text>
+<text x="2335" y="1031" font-size="9" fill="#777">T19</text>
+<rect x="3010" y="1020" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="3070" y="1049" text-anchor="middle">Verify bank change</text>
+<text x="3070" y="1063" text-anchor="middle">by call-back</text>
+<text x="3015" y="1031" font-size="9" fill="#777">T20</text>
+<rect x="3690" y="1020" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="3750" y="1049" text-anchor="middle">Resolve hold and</text>
+<text x="3750" y="1063" text-anchor="middle">release</text>
+<text x="3695" y="1031" font-size="9" fill="#777">T21</text>
+<rect x="2330" y="450" width="120" height="64" rx="8" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="2390" y="479" text-anchor="middle">Complete vendor</text>
+<text x="2390" y="493" text-anchor="middle">setup</text>
+<text x="2335" y="461" font-size="9" fill="#777">T22</text>
+<circle cx="4090" cy="1052" r="16" fill="#fff" stroke="#222" stroke-width="3.5"/>
+<text x="4090" y="1082" text-anchor="middle" font-size="11">Invoice rejected</text>
+</svg>

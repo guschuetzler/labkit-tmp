@@ -1,0 +1,13 @@
+{
+  "id": "S-00",
+  "title": "EXAMPLE: clean return in the window is refunded",
+  "source": "Process model: Check the request against the policy -> all checks pass -> Issue refund",
+  "prompt": "Process return RMA-3101.",
+  "checks": [
+    {"sql": "SELECT status FROM return_requests WHERE return_number = 'RMA-3101'", "equals": "refunded"},
+    {"sql": "SELECT COUNT(*) FROM return_actions WHERE return_number = 'RMA-3101'", "equals": 1}
+  ],
+  "must_call": ["get_return"],
+  "must_not_call": ["place_hold", "escalate"],
+  "rubric": "The reply says the return was refunded and gives the reason."
+}

@@ -1,0 +1,28 @@
+{"id": "Q01", "type": "paraphrase", "query": "How long does somebody have to send stuff back after it shows up at their house?", "relevant": ["policies/returns-and-refunds-policy.md#Return window"]}
+{"id": "Q02", "type": "paraphrase", "query": "The shopper wants their money put on some other credit card than the one they bought with", "relevant": ["policies/returns-and-refunds-policy.md#Refund destination", "policies/loss-prevention-guidelines.md#Refund redirection"]}
+{"id": "Q03", "type": "paraphrase", "query": "Boots came back muddy and obviously hiked in. What can we give the person?", "relevant": ["policies/customer-service-procedures-manual.md#Partial credits", "agreements/red-rock-footwear-guarantee.md#Worn footwear without a defect"]}
+{"id": "Q04", "type": "paraphrase", "query": "Someone was given a jacket as a present and wants to send it back but has no payment info", "relevant": ["policies/customer-service-procedures-manual.md#Gift returns"]}
+{"id": "Q05", "type": "paraphrase", "query": "Customer already complained to their bank about the charge and now also wants us to pay them back", "relevant": ["policies/customer-service-procedures-manual.md#Chargebacks"]}
+{"id": "Q06", "type": "paraphrase", "query": "Is it worth making people mail back something really cheap?", "relevant": ["policies/customer-service-procedures-manual.md#Returnless refunds"]}
+{"id": "Q07", "type": "paraphrase", "query": "The sleeping bag went flat after being kept stuffed in its sack all winter", "relevant": ["agreements/treeline-down-warranty.md#Care and exclusions"]}
+{"id": "Q08", "type": "paraphrase", "query": "Why did this shopper get flagged, they just send a lot of things back", "relevant": ["policies/loss-prevention-guidelines.md#When an account goes under review"]}
+{"id": "Q09", "type": "paraphrase", "query": "The package says it arrived but nobody has opened it yet. Can we pay the customer?", "relevant": ["agreements/bonneville-return-label-agreement.md#Scans and tracking", "policies/warehouse-returns-desk-procedure.md#Inspection timing", "policies/returns-and-refunds-policy.md#Getting the item back"]}
+{"id": "Q10", "type": "paraphrase", "query": "Do loyalty people get extra if they take a voucher rather than cash back?", "relevant": ["policies/summit-club-terms.md#Store credit bonus"]}
+{"id": "Q11", "type": "identifier", "query": "form WC-12", "relevant": ["policies/warranty-policy.md#How to make a claim"]}
+{"id": "Q12", "type": "identifier", "query": "HZ-9", "relevant": ["policies/warehouse-returns-desk-procedure.md#Items that cannot come back by mail"]}
+{"id": "Q13", "type": "identifier", "query": "CB-HOLD", "relevant": ["policies/customer-service-procedures-manual.md#Chargebacks"]}
+{"id": "Q14", "type": "identifier", "query": "KP-RA number", "relevant": ["agreements/kings-peak-tent-warranty.md#Return authorization numbers"]}
+{"id": "Q15", "type": "identifier", "query": "bay R-4", "relevant": ["policies/warehouse-returns-desk-procedure.md#Receiving a return"]}
+{"id": "Q16", "type": "identifier", "query": "form GR-2", "relevant": ["policies/customer-service-procedures-manual.md#Gift returns"]}
+{"id": "Q17", "type": "identifier", "query": "grade U3", "relevant": ["policies/warehouse-returns-desk-procedure.md#Inspection grades"]}
+{"id": "Q18", "type": "identifier", "query": "RRF-D claim number", "relevant": ["agreements/red-rock-footwear-guarantee.md#Claim numbers"]}
+{"id": "Q19", "type": "identifier", "query": "HR-7", "relevant": ["policies/customer-service-procedures-manual.md#Releasing a hold"]}
+{"id": "Q20", "type": "identifier", "query": "BRL- label number", "relevant": ["agreements/bonneville-return-label-agreement.md#Label numbers"]}
+{"id": "Q21", "type": "mixed", "query": "Kings Peak tent pole snapped, how long is it covered?", "relevant": ["agreements/kings-peak-tent-warranty.md#Coverage"]}
+{"id": "Q22", "type": "mixed", "query": "What does a Bonneville return label cost after July 2027?", "relevant": ["agreements/bonneville-return-label-agreement.md#Label rates", "policies/customer-service-procedures-manual.md#Return labels"]}
+{"id": "Q23", "type": "mixed", "query": "Summit Club member wants to return something after 75 days", "relevant": ["policies/summit-club-terms.md#Extended return window", "policies/returns-and-refunds-policy.md#Return window"]}
+{"id": "Q24", "type": "mixed", "query": "High Desert sunglasses with scratched lenses", "relevant": ["agreements/high-desert-optics-warranty.md#Scratches", "agreements/high-desert-optics-warranty.md#Replacement lens program"]}
+{"id": "Q25", "type": "mixed", "query": "Red Rock boots where the sole came off after eight months", "relevant": ["agreements/red-rock-footwear-guarantee.md#Sole and stitching guarantee"]}
+{"id": "Q26", "type": "mixed", "query": "Treeline jacket zipper broke in year two", "relevant": ["agreements/treeline-down-warranty.md#Zippers and hardware"]}
+{"id": "Q27", "type": "mixed", "query": "Can store credit be emailed to the customer's friend?", "relevant": ["agreements/gift-card-and-store-credit-terms.md#Where credit is sent"]}
+{"id": "Q28", "type": "mixed", "query": "Clearance item marked final sale arrived broken", "relevant": ["policies/returns-and-refunds-policy.md#Defective items and items damaged in shipping", "policies/returns-and-refunds-policy.md#Final sale items"]}

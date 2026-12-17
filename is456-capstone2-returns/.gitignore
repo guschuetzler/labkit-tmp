@@ -1,0 +1,28 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Rebuilt by data/reset_db.py
+data/sandbox.db
+
+# Every scenario run writes traces here. Commit the ones a lab asks for with `git add -f`.
+traces/*
+!traces/.gitkeep
+
+# Built by `uv run -m knowledge.search build`
+knowledge/index/
+
+# Test cache
+.pytest_cache/
